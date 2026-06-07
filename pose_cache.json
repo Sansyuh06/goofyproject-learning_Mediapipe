@@ -1,0 +1,32 @@
+{
+  "thinking": [
+    "meme_templates\\thinking_monkey.jpg"
+  ],
+  "pointing": [],
+  "index_finger_up": [],
+  "facepalm": [],
+  "arms_crossed": [],
+  "hands_up": [],
+  "praying": [],
+  "peace_sign": [],
+  "thumbs_up": [
+    "meme_templates\\thumbsup_cool.webp"
+  ],
+  "fist": [],
+  "salute": [],
+  "shrug": [],
+  "dab": [],
+  "hands_on_chin": [
+    "meme_templates\\hands_chin_ragebait.jpeg"
+  ],
+  "mind_blown": [],
+  "mouth_open": [
+    "meme_templates\\suprised.jpg"
+  ],
+  "eyes_closed": [
+    "meme_templates\\dog_realizing.jpg"
+  ],
+  "neutral": [
+    "meme_templates\\nerd.jpeg"
+  ]
+}
